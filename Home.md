@@ -30,7 +30,7 @@ Click on the Login button in the center of the page to log in with an existing a
 ![Image 12-6-24 at 2 33 PM](https://github.com/user-attachments/assets/2a26572b-f76a-48ca-b337-6782deee76c0)
 
 #### 1a. Create an Account
-Press the purple link, which will take you to the Create an Account page. 
+If you do not already have an account, press the purple link, which will take you to the Create an Account page. Note that if you already have an account, and attempt to create a new one with the same email, Fraudninja will notify you. 
 
 ![Image 12-6-24 at 3 37 PM](https://github.com/user-attachments/assets/bd42f356-571e-457d-af82-14d63b5595d9)
 
