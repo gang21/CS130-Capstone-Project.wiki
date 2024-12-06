@@ -41,12 +41,24 @@ Once on the Gameplay page, you will see the following:
 
 ![Image 12-6-24 at 2 36 PM](https://github.com/user-attachments/assets/5e513409-8695-44a4-a710-c1be5f960cc8)
 
-A: Your current score. No matter where you navigate on the website, you maintain your score. Ten points are added for each correctly answered question. 
-B: The current play card. This will either be in the format of a text message or an email. It will include a sender, which is either a phone number or an email, and a message. With your mouse, you can drag the play card to the right or left. If you drag the play card to the left, you will be selecting 'Corrupt'. If you drag the play card to the right, you will be selecting 'Honorable'. Use your ninja knowledge to distinguish if the sender aims to deceive you, or if the message source abides by moral code. 
-C: Red Corrupt Button. Select this button to deem the message 'Corrupt'. 
-D: Green Honorable Button. Select this button to deem the message 'Honorable'. 
+### A: Your current score. 
 
-Once you make a decision on a card, you will receive feedback. 
+No matter where you navigate on the website, you maintain your score. Ten points are added for each correctly answered question. 
+
+### B: The current play card. 
+
+This will either be in the format of a text message or an email. It will include a sender, which is either a phone number or an email, and a message. With your mouse, you can drag the play card to the right or left. If you drag the play card to the left, you will be selecting 'Corrupt'. If you drag the play card to the right, you will be selecting 'Honorable'. Use your ninja knowledge to distinguish if the sender aims to deceive you, or if the message source abides by moral code. 
+
+### C: Red Corrupt Button.
+
+ Select this button to deem the message 'Corrupt'. 
+
+### D: Green Honorable Button. 
+
+Select this button to deem the message 'Honorable'. 
+
+### Feedback
+Once you make a decision on a card, you will receive **feedback**. 
 <img width="807" alt="Screenshot 2024-12-06 at 2 37 12 PM" src="https://github.com/user-attachments/assets/65c99e2e-21ae-4eb9-aefb-7636927e9558">
 Press the continue button to examine the next card. 
 Here is an example of a message that is in the format of an email: 
