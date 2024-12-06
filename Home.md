@@ -71,7 +71,7 @@ Here is an example of a message that is in the format of an email:
 
 ![Image 12-6-24 at 2 38 PM](https://github.com/user-attachments/assets/0f69a3a0-eec6-42b3-837a-3455d620a195)
 
-#### Graduation
+### 3. Graduating
 Once your score surpasses 1000 points, the feedback card will include the button 'Finish' instead of 'Continue'. Once you click on 'Finish', you will see the following: 
 
 ![Image 12-6-24 at 2 44 PM copy](https://github.com/user-attachments/assets/dc7a54f8-2ed3-409d-804a-59c57e42b055)
@@ -101,7 +101,7 @@ Once you have graduated, check the inbox of the email you used to sign up for Fr
 ![Image 12-6-24 at 2 45 PM](https://github.com/user-attachments/assets/1513d805-b71f-4aaf-a7ab-84ad13085aee)
 
 
-### 3. Resources 
+### 4. Resources 
 
 This is the resource page. Highlighted is a card for a particular type of scam, with a title. 
 
@@ -112,7 +112,7 @@ Clicking anywhere on the card will open up a larger version of the card, where y
 ![Image 12-6-24 at 2 51 PM (1)](https://github.com/user-attachments/assets/da2a7a7d-efcf-402b-b9bb-5c91802990c0)
 
 
-### 4. Leaderboard 
+### 5. Leaderboard 
 
 On the Leaderboard page, you can see other players' scores and names. Scores are cumulative, so you can keep increasing your score indefinitely. Your own row will be highlighted, and there are icons for the first, second, and third Fraud Ninjas.
 
