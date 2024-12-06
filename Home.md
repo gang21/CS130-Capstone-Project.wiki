@@ -94,6 +94,13 @@ Clicking on either location D appears will bring you to the Leaderboard.
 
 In the upper right corner, there is a small icon that appears once you have graduated. 
 
+#### Graduation Email
+
+Once you have graduated, check the inbox of the email you used to sign up for FraudNinja. You should receive an email that congratulates you on your hard work. 
+
+![Image 12-6-24 at 2 45 PM](https://github.com/user-attachments/assets/1513d805-b71f-4aaf-a7ab-84ad13085aee)
+
+
 ### 3. Resources 
 
 This is the resource page. Highlighted is a card for a particular type of scam, with a title. 
