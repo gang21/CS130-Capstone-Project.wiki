@@ -25,6 +25,7 @@ This will start a backend server on port `4000` and a frontend server (targeting
 ## Usage
 
 ### 1. Login
-Click on the Login button o
-<img width="803" alt="Screenshot 2024-12-06 at 2 25 05 PM" src="https://github.com/user-attachments/assets/32e999c4-8d9f-46b7-a810-e41683371ead">
-n the top left corner of the page to log in. 
+Click on the Login button on the top left corner of the page to log in. 
+
+![Image 12-6-24 at 2 26 PM](https://github.com/user-attachments/assets/c5a7e127-97ac-4dda-ae15-accbe64a6aa3)
+
