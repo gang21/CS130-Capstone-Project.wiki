@@ -30,7 +30,9 @@ Click on the Login button in the center of the page to log in with an existing a
 ![Image 12-6-24 at 2 33 PM](https://github.com/user-attachments/assets/2a26572b-f76a-48ca-b337-6782deee76c0)
 
 #### 1a. Create an Account
-Press this link, which will take you to the Create an Account page. 
+Press the purple link, which will take you to the Create an Account page. 
+
+![Image 12-6-24 at 3 37 PM](https://github.com/user-attachments/assets/bd42f356-571e-457d-af82-14d63b5595d9)
 
 Enter your name, username, email, and password. Note that you must enter your password twice in order to confirm your account. 
 
